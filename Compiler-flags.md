@@ -1,10 +1,10 @@
 C11 is preferred. Following are the used compiler flags:
 
-Global flags:
+**Global flags:**
 
 '-DGLIB_DISABLE_DEPRECATION_WARNINGS',
 
-Project flags:
+**Project flags:**
 
 '-Wall',
 
