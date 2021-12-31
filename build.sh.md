@@ -1,4 +1,4 @@
-#!/bin/bash
+```#!/bin/bash
 echo "Getting root priviledges . . ."
 sudo echo "Done!"
 echo
@@ -11,4 +11,4 @@ meson --prefix=/usr      \
       ..
 ninja && sudo ninja install
 cd ..
-rm -rf build
+rm -rf build```
