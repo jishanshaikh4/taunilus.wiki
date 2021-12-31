@@ -1,4 +1,4 @@
-## Dependencies
+**Dependencies**
 
 - glib_ver, version: '>= 2.67.1'
 - gio-2.0, version: glib_ver
@@ -15,12 +15,12 @@
 - tracker-sparql, version: 'latest'
 - libxml-2.0, version: '>= 2.7.8'
 
-Additional dependencies:
+**Additional dependencies:**
 
 - If using `selinux`, then {(libselinux, version: '>= 2.0')}
 - If using `extensions`, then {('gexiv2', version: '>= 0.14.0'), ('gstreamer-tag-1.0'), ('gstreamer-pbutils-1.0')}
 
-Runtime dependencies:
+**Runtime dependencies:**
 
 - [Bubblewrap](https://github.com/projectatomic/bubblewrap) installed. tag:security.
 - [Tracker (including tracker-miners)](https://gitlab.gnome.org/GNOME/tracker) properly set up and with all features enabled. tag:indexing.
